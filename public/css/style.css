@@ -1,0 +1,26 @@
+nav {
+    background-color: crimson;
+    width: 100%;
+    display: flex;
+    padding: 0;
+}
+
+nav ul {
+    display: flex;
+    gap: 12px;
+    list-style-type: none;
+    list-style: none;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: medium;
+    font-weight: 600;
+}
+
+body {
+    background-color: aliceblue;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
